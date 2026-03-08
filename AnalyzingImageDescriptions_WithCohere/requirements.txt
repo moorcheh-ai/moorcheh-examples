@@ -1,0 +1,3 @@
+cohere>=5.0.0
+moorcheh-sdk>=1.3.0
+python-dotenv>=1.0.0
